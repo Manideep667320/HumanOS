@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+chromadb
+pydantic
+pydantic-settings
+requests
+PyMuPDF
+python-multipart
